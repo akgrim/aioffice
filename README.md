@@ -13,9 +13,9 @@ An office of AI coworkers on your own computer. By GrimLIFE Studio (A.K. Piatek)
 
 These links always give you the newest version. This repository holds the downloads only, not the source.
 
-- **AIOffice Matrix Server** is the brain. Your coworkers live there and go on working when every window is closed.
+- **Building** is the window you start with. It shows every floor at a glance, and your coworkers go on working when every window is closed.
 - **AIOffice 3D** is a room you walk through. With a graphics card you get the full picture. Without one, it tests your computer and chooses a picture that runs smoothly.
-- **AIOffice GUI** is the same office as a plain, fast window.
+- **Plain office** is the same office as a simple, fast window.
 
 You can also link your phone, or try it in VR.
 
@@ -26,7 +26,7 @@ AIOffice does not have a paid certificate from Microsoft or Apple yet. If you do
 - **Windows** may say "Windows protected your PC". Choose **More info**, then **Run anyway**. Some PCs with Smart App Control only allow programs with a certificate. AIOffice cannot be installed there yet.
 - **Mac** may refuse the first start. Close the message, open **System Settings, Privacy & Security**, and choose **Open Anyway**.
 
-On a Mac, Claude is the only real AI tool for now. The Apple chip version was opened and checked on a Mac at GitHub, but not yet used by many people.
+On a Mac, use Claude Code. Codex and Gemini are untested there and may not work yet. Both Mac versions were opened and checked on Macs at GitHub, but not yet used by many people.
 
 ## Good to know
 
